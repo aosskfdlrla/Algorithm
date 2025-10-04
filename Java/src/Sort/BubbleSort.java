@@ -19,6 +19,5 @@ public class BubbleSort {
         int temp = input[num1];
         input[num1] = input[num2];
         input[num2] = temp;
-
     }
 }
